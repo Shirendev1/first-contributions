@@ -1,4 +1,6 @@
-# Contributors
+# Contributors 
+
+- **Enkhtsetseg Shirendev**: Learning, creating, and contributing for a better future 🌱
 
 - [BOUKEF Mohamed Lamine](https://github.com/Boukef): If you’re reading this, you matter. Have a great day!
 rodrick
